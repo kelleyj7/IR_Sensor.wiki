@@ -4,5 +4,6 @@
 This simple output produced by decoding the IR signal can be seen turning a LED on and off Here:
 [Youtube](https://youtube.com/shorts/IM0rhG3GuSY?feature=share)
 
-![IR_Sniffer](https://user-images.githubusercontent.com/86811108/164085162-3619d23f-609a-4376-b03b-ba5730572ad2.png)
+
+![Untitled drawing](https://user-images.githubusercontent.com/86811108/164085576-ee1f49a2-2528-42e8-8976-a79f3f0d0b78.jpg)
 

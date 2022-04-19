@@ -7,3 +7,5 @@ This simple output produced by decoding the IR signal can be seen turning a LED 
 
 ![Untitled drawing](https://user-images.githubusercontent.com/86811108/164085576-ee1f49a2-2528-42e8-8976-a79f3f0d0b78.jpg)
 
+The code provided uses the button press one to turn on the LED and the button press two to turn off the LED.
+

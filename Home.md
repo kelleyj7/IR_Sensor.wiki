@@ -11,4 +11,6 @@ The code provided uses the button press one to turn on the LED and the button pr
 
 The code can be found [here](https://github.com/kelleyj7/IR_Sensor/tree/main/IR_Midterm)
 
-The challenge in the embedded system is not the output but in the code that allows the decoding.  In my implementation of the IR sniffer, I used an interrupt timer and a pin interrupt connected to the IR reciever.  Using these in combination to determine the differences between 1.25 ms and 2.5 ms in between pulses.  If there is only a 1.25ms difference then this is a logical 0, but if there is a 2.5ms difference it is a logical 1.  
+The challenge in the embedded system is not the output but in the code that allows the decoding.  In my implementation of the IR sniffer, I used an interrupt timer and a pin interrupt connected to the IR receiver.  Using these in combination to determine the differences between 1.25 ms and 2.5 ms in between pulses.  If there is only a 1.25ms difference then this is a logical 0, but if there is a 2.5ms difference it is a logical 1.  
+
+This array of binary code is then converted to a decimal value which correlates to the outputs of the IR transmitter which can be found on this [Page](https://gist.github.com/steakknife/e419241095f1272ee60f5174f7759867).

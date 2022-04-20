@@ -9,3 +9,4 @@ This simple output produced by decoding the IR signal can be seen turning a LED 
 
 The code provided uses the button press one to turn on the LED and the button press two to turn off the LED.
 
+The code can be found [here](https://github.com/kelleyj7/IR_Sensor/tree/main/IR_Midterm)

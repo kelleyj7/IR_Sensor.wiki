@@ -19,7 +19,7 @@ HOW TO EDIT FOR YOUR USE:
 
 This code only tests the last 4 Hex values of the IR signal as the MP3 IR remote used follows the format FFXXXX. 
 
-To adopt your IR remote find the HEX values for your remote and convert the last 4 to decimal ([This website can help calculate](https://www.rapidtables.com/convert/number/hex-to-decimal.html )
+To adopt your IR remote find the HEX values for your remote and convert the last 4 to decimal ([This website can help calculate](https://www.rapidtables.com/convert/number/hex-to-decimal.html) )
 Then edit the if statements within the main method to the values you calculated 
 You can then run different methods within that if statement to complete your tasks
 My task was simply turning an LED on and off but using this code you can use it as a starting point.
